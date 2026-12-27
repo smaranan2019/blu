@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="monospace" shape-rendering="crispEdges">
+  <!-- Illustration only: a mock-up of the triage portal, not a real screenshot. -->
+  <rect width="1600" height="900" fill="#011f4b"/>
+  <rect x="0" y="0" width="1600" height="90" fill="#03396c"/>
+  <rect x="60" y="30" width="30" height="30" fill="#ffb347"/>
+  <text x="110" y="56" font-size="30" font-weight="700" fill="#ffb347">HOLMES</text>
+  <text x="290" y="56" font-size="22" fill="#b3cde0">self-service triage</text>
+
+  <text x="800" y="200" text-anchor="middle" font-size="34" font-weight="700" fill="#b3cde0">Paste a log or error to find who owns the fix</text>
+  <rect x="200" y="250" width="1200" height="90" fill="#000814" stroke="#6497b1" stroke-width="6"/>
+  <text x="240" y="307" font-size="28" fill="#6497b1">AUTH_DECLINED  req=…  stage=…</text>
+  <rect x="1190" y="262" width="196" height="66" fill="#ffb347"/>
+  <text x="1288" y="306" text-anchor="middle" font-size="26" font-weight="700" fill="#000814">TRIAGE</text>
+
+  <rect x="200" y="400" width="1200" height="64" fill="#03396c"/>
+  <g font-size="24" font-weight="700" fill="#ffb347">
+    <text x="230" y="442">STAGE</text><text x="560" y="442">CHECK</text><text x="980" y="442">RESULT</text><text x="1200" y="442">OWNER</text>
+  </g>
+  <g fill="none" stroke="#005b96" stroke-width="3">
+    <rect x="200" y="464" width="1200" height="320"/>
+    <line x1="200" y1="544" x2="1400" y2="544"/><line x1="200" y1="624" x2="1400" y2="624"/><line x1="200" y1="704" x2="1400" y2="704"/>
+  </g>
+  <g font-size="24" fill="#b3cde0">
+    <text x="230" y="514">1 · Client</text><text x="560" y="514">Certificate valid</text>
+    <text x="230" y="594">2 · Routing</text><text x="560" y="594">Merchant set up</text>
+    <text x="230" y="674">3 · Engine</text><text x="560" y="674">Rules evaluated</text>
+    <text x="230" y="754">4 · Network</text><text x="560" y="754">Response received</text>
+  </g>
+  <g font-size="24" font-weight="700">
+    <text x="980" y="514" fill="#7fd18b">PASS</text><text x="1200" y="514" fill="#6497b1">—</text>
+    <text x="980" y="594" fill="#ff6b6b">FAIL</text><text x="1200" y="594" fill="#ffb347">Data setup</text>
+    <text x="980" y="674" fill="#6497b1">SKIP</text><text x="1200" y="674" fill="#6497b1">—</text>
+    <text x="980" y="754" fill="#6497b1">SKIP</text><text x="1200" y="754" fill="#6497b1">—</text>
+  </g>
+  <text x="800" y="850" text-anchor="middle" font-size="20" fill="#6497b1">ILLUSTRATION · INTERNAL TOOL</text>
+</svg>

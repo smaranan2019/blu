@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="monospace" shape-rendering="crispEdges">
+  <!-- Illustration only: a mock-up of the reporting dashboard, not real data. -->
+  <rect width="1600" height="900" fill="#011f4b"/>
+  <rect x="0" y="0" width="1600" height="90" fill="#03396c"/>
+  <rect x="60" y="30" width="30" height="30" fill="#ffb347"/>
+  <text x="110" y="56" font-size="30" font-weight="700" fill="#ffb347">OPS DASHBOARD</text>
+  <text x="1540" y="56" text-anchor="end" font-size="22" fill="#b3cde0">published to Confluence</text>
+
+  <g font-size="22" fill="#b3cde0">
+    <rect x="60" y="130" width="350" height="150" fill="#03396c"/><text x="90" y="180">Support requests</text>
+    <rect x="440" y="130" width="350" height="150" fill="#03396c"/><text x="470" y="180">Code changes</text>
+    <rect x="820" y="130" width="350" height="150" fill="#03396c"/><text x="850" y="180">Incidents</text>
+    <rect x="1200" y="130" width="340" height="150" fill="#03396c"/><text x="1230" y="180">SLA met</text>
+  </g>
+  <g fill="#ffb347">
+    <rect x="90" y="210" width="180" height="40"/><rect x="470" y="210" width="140" height="40"/>
+    <rect x="850" y="210" width="90" height="40"/><rect x="1230" y="210" width="200" height="40"/>
+  </g>
+
+  <rect x="60" y="320" width="900" height="520" fill="#000814" stroke="#005b96" stroke-width="4"/>
+  <text x="90" y="370" font-size="22" fill="#b3cde0">Volume by month</text>
+  <g fill="#005b96">
+    <rect x="120" y="620" width="70" height="180"/><rect x="230" y="560" width="70" height="240"/>
+    <rect x="340" y="600" width="70" height="200"/><rect x="450" y="500" width="70" height="300"/>
+    <rect x="560" y="540" width="70" height="260"/><rect x="670" y="460" width="70" height="340"/>
+  </g>
+  <rect x="780" y="420" width="70" height="380" fill="#ffb347"/>
+  <line x1="100" y1="800" x2="920" y2="800" stroke="#6497b1" stroke-width="4"/>
+
+  <rect x="1000" y="320" width="540" height="520" fill="#000814" stroke="#005b96" stroke-width="4"/>
+  <text x="1030" y="370" font-size="22" fill="#b3cde0">Root causes</text>
+  <g font-size="20" fill="#6497b1">
+    <text x="1030" y="440">Configuration</text><rect x="1250" y="418" width="240" height="30" fill="#ffb347"/>
+    <text x="1030" y="510">Data setup</text><rect x="1250" y="488" width="180" height="30" fill="#6497b1"/>
+    <text x="1030" y="580">Client side</text><rect x="1250" y="558" width="130" height="30" fill="#6497b1"/>
+    <text x="1030" y="650">Platform</text><rect x="1250" y="628" width="80" height="30" fill="#6497b1"/>
+    <text x="1030" y="720">Other</text><rect x="1250" y="698" width="40" height="30" fill="#6497b1"/>
+  </g>
+  <text x="800" y="880" text-anchor="middle" font-size="18" fill="#6497b1">ILLUSTRATION · NOT REAL DATA</text>
+</svg>

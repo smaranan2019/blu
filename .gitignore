@@ -11,4 +11,6 @@ docs/
 tests/
 scripts/
 package.json
-.github/
+# The test workflow needs tests/ and scripts/, which stay local.
+# The Pages deploy workflow (pages.yml) is published.
+.github/workflows/ci.yml

@@ -115,6 +115,8 @@ projects:
       - "Safe under concurrent load: a shared, pooled HTTP client removed a 50–200 ms TLS handshake from every upstream call; bounded fan-out and request threads, and token caching with an AD-lockout guard, let it scale out by adding pods."
       - "Request IDs shown to users, structured logs for every upstream call, and real 5xx responses, so failures show up in metrics instead of hiding behind HTTP 200s. 117 offline tests seeded from redacted production payloads."
     tags: [Python, FastAPI, httpx, ADFS / OAuth2, Vanilla JS, pytest, Kubernetes, Datadog APM, Splunk]
+    photos:
+      - images/projects/holmes/1.svg          # illustration: internal tool, no real screenshot
 
   - title: "Payment Ops & Work Dashboards — Automated Reporting Pipeline"
     client: "JPMorgan Chase · internal tool"
@@ -124,6 +126,20 @@ projects:
       - "Publishes to Confluence over the REST API with PAT auth, with a --dry-run mode."
       - "GitHub Copilot (MCP) pulls the latest payment state from the internal ticketing system and publishes it: one engine serving a team Ops Dashboard and a personal Work Dashboard."
     tags: [Python, requests, Confluence REST API, Vanilla JS, HTML, GitHub Copilot, MCP]
+    photos:
+      - images/projects/dashboards/1.svg      # illustration: internal tool, not real data
+
+  - title: "My Dream Home — Walkable 3D House"
+    client: "Personal project"
+    date: "Dec 2026"
+    summary: "A 15 × 16 m home modelled room by room in Sculta from a hand-drawn floor plan, then built into a page you can explore in the browser: a 3D overview, a flat plan, or walking through it in first person."
+    bullets:
+      - "Each room is its own model file in floor-plan coordinates, sharing one library of shapes, colours and materials, so a room can be rebuilt on its own."
+      - "Walk mode has doors, lighting and a walk map of where you can and can't go."
+    tags: [JavaScript, Three.js, Sculta, 3D modelling, GitHub Pages]
+    link: "https://smaranan2019.github.io/my-dream-home/"
+    photos:
+      - images/projects/dreamhome/1.webp
 
   - title: "Snif — Singapore Haze Widget"
     client: "Personal project · iOS & Android"
@@ -132,6 +148,8 @@ projects:
       - "Native on both platforms: SwiftUI + WidgetKit on iOS, Jetpack Compose + Glance on Android."
       - "One tested core shared by the app and the widget, with explicit no-data and stale states, so unknown air is never shown as safe."
     tags: [Swift, Kotlin, SwiftUI, Jetpack Compose, WidgetKit, Glance, REST API, CI]
+    photos:
+      - images/projects/snif/icon.png         # app icon; the app isn't public yet
 
   - title: "Credit Card Rewards System"
     client: "Ascenda · university project"
@@ -139,16 +157,19 @@ projects:
     summary: "Full-stack AWS application (React + Spring Boot) managing 10K+ daily transactions, reducing point-redemption latency by 40%. CI/CD with CodePipeline and automated fraud checks on Lambda."
     tags: [React, Spring Boot, AWS, Lambda, CodePipeline]
     photos:
-      - images/projects/rewards/1.svg
-      - images/projects/rewards/2.svg
+      - images/projects/rewards/1.webp        # architecture
+      - images/projects/rewards/2.png         # home screen
+      - images/projects/rewards/3.png         # transactions
 
   - title: "VR Market Sentiment Dashboard"
     client: "SafeVR · university project"
     date: "Oct 2022"
     summary: "Real-time sentiment analysis tool (Python, AWS Lambda) tracking 1K+ VR user reviews, guiding feature prioritisation for 5+ product teams."
     tags: [Python, AWS Lambda, NLP]
+    link: "https://github.com/smaranan2019/projectEase"
     photos:
-      - images/projects/safevr/1.svg
+      - images/projects/safevr/1.jpg          # project poster
+      - images/projects/safevr/2.jpg          # architecture
 
 # ── Driver's cab · console ───────────────────────────────────
 skills:
@@ -169,7 +190,7 @@ skills:
 contact:
   heading: "End of the line"
   message: "Thanks for riding Blu. Let's build something together."
-  email: "you@example.com"                 # TODO: your email
+  email: "f18.walsh@gmail.com"
   # phone: "+65 …"                        # optional — left off so it isn't public
   location: "Singapore"
   # icon is picked from the label/url (linkedin, github, medium, website).
@@ -178,11 +199,11 @@ contact:
     - label: "LinkedIn"
       url: "https://www.linkedin.com/in/francesseverino"
     - label: "GitHub"
-      url: "https://github.com/"           # TODO
+      url: "https://github.com/smaranan2019"
     - label: "Website"
       url: "https://example.com"           # TODO
     - label: "Medium"
-      url: "https://medium.com/"           # TODO
+      url: "https://medium.com/@f18.walsh"
 
 # ── Interface text ───────────────────────────────────────────
 # Every word the site shows that isn't your content. Change any of these

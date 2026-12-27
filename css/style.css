@@ -220,7 +220,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   touch-action: pan-y;   /* vertical swipes still scroll the page */
 }
 .carousel-track { display: flex; height: 100%; transition: transform .35s steps(6); }
-.carousel-track img { flex: none; width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; user-select: none; -webkit-user-drag: none; }
+/* contain, not cover: posters and diagrams lose their edges if cropped. */
+.carousel-track img { flex: none; width: 100%; height: 100%; object-fit: contain; user-select: none; -webkit-user-drag: none; }
 .carousel-btn {
   position: absolute; top: 50%; transform: translateY(-50%);
   width: 40px; height: 40px; display: grid; place-items: center;
